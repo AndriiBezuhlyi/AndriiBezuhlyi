@@ -1,63 +1,76 @@
-# Andrii Bezuhlyi
+# Hi, I'm Andrii Bezuhlyi 👋
 
-Frontend Developer (JavaScript / React)
+### Junior Frontend Developer | JavaScript | React
+
+I build responsive web applications with clean, modular JavaScript and practical user interfaces.
+
+Currently based in France and open to remote Trainee and Junior Frontend opportunities.
 
 ## About Me
 
-I'm a 22-year-old frontend developer from Ukraine, currently living in France.
-I’ve been learning programming with a strong focus on JavaScript and React.
-My English level is B1+ and continuously improving.
-
----
+* Building responsive frontend applications with JavaScript and SCSS
+* Working with REST APIs, asynchronous requests and application state
+* Learning React through practical projects
+* Focused on clean code, modular architecture and responsive design
+* English level: B1+ (Intermediate)
 
 ## Tech Stack
 
-* HTML5 / SCSS
-* JavaScript (ES6+)
-* React (in progress)
-* Git / GitHub
-* REST APIs (basic)
+**Core**
+
+* HTML5
+* CSS3
+* SCSS
+* JavaScript ES6+
+
+**Frontend**
+
+* DOM API
+* React fundamentals
+* Responsive Web Design
+* Vite
+
+**Data and APIs**
+
+* REST APIs
 * JSON Server
----
-Soon: 
-* TypeScript
----
+* Local Storage
+* Asynchronous JavaScript
 
-## Current Focus
+**Tools**
 
-* Improving React fundamentals
-* Building real-world practice projects
-* Strengthening JavaScript fundamentals
-* Preparing for TypeScript
+* Git
+* GitHub
+* npm
+* Chrome DevTools
 
----
+## Featured Project
 
-## Projects
+### MyFlashCards
 
-### FlashCards App
+A responsive English vocabulary learning application built with Vanilla JavaScript, SCSS, Vite and JSON Server.
 
-A personal project for learning and practicing English vocabulary.
+Key functionality:
 
-* Word management system
-* Learning / repetition logic
-* Basic state handling
-* Local data storage
+* CRUD operations for vocabulary management
+* Custom state store based on the publish–subscribe pattern
+* REST API integration and asynchronous requests
+* Reusable form validation
+* Real-time search
+* Weighted study mode
+* Automatic learning progress tracking
+* Dashboard statistics
+* Light and dark themes
+* Responsive layout
 
-GitHub: https://github.com/AndriiBezuhlyi/MyFlashCards
+[View repository](https://github.com/AndriiBezuhlyi/MyFlashCards)
 
----
+## Currently Working On
 
-## Goals
-
-* Become confident in React development
-* Build production-level projects
-* Learn TypeScript
-* Land a Junior Frontend / React role
-
----
+I am currently building a responsive e-commerce application with React to practice components, hooks, routing, state management and API integration.
 
 ## Contact
 
-* LinkedIn: https://www.linkedin.com/in/andrii-bezuhlyi-b83a31416/
-* Email: wotriger@gmail.com
-
+* [LinkedIn](https://www.linkedin.com/in/andrii-bezuhlyi-b83a31416/)
+* [GitHub](https://github.com/AndriiBezuhlyi)
+* Email: [wotriger@gmail.com](mailto:wotriger@gmail.com)
