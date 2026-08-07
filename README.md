@@ -63,7 +63,7 @@ Key functionality:
 * Light and dark themes
 * Responsive layout
 
-🔗 Live Demo: [https://твоя-посилання.vercel.app](https://flash-cards-app-psi.vercel.app/
+🔗 Live Demo: https://flash-cards-app-psi.vercel.app/
 
 [View repository](https://github.com/AndriiBezuhlyi/MyFlashCards)
 
