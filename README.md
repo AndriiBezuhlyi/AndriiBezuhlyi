@@ -1,10 +1,12 @@
 # Hi, I'm Andrii 👋
 
-### Aspiring Frontend Developer | JavaScript | TypeScript | React
+### Junior JavaScript Developer | Frontend Development
 
-Self-taught developer based in France. Since October 2025, I've been building personal and collaborative web applications, with a focus on frontend development, API integration, and practical full-stack projects. I have foundational knowledge of React and Angular and continue to develop my skills through hands-on projects.
+Self-taught developer based in France. Since October 2025, I've been building personal and collaborative web applications, focusing on JavaScript, frontend development, API integration, and practical full-stack projects.
 
-I'm looking for a Frontend Trainee opportunity where I can strengthen my skills and gain experience in a professional development team.
+JavaScript is my primary development skill. I have foundational knowledge of React and Angular, while continuing to build practical experience with both frameworks. I'm currently learning TypeScript and expanding my ability to use it in real projects.
+
+I'm looking for a Junior JavaScript Developer opportunity. I'm also open to Trainee-level roles focused on React or Angular, where I can deepen my knowledge of these frameworks in a professional team.
 
 ## Tech Stack
 
