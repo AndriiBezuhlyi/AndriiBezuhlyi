@@ -1,10 +1,10 @@
 # Hi, I'm Andrii 👋
 
-### Frontend Developer | JavaScript | TypeScript | React | Angular
+### Aspiring Frontend Developer | JavaScript | TypeScript | React
 
-Self-taught developer based in France. Since October 2025, I've been building personal and collaborative web applications, with a focus on frontend development, API integration, and practical full-stack projects.
+Self-taught developer based in France. Since October 2025, I've been building personal and collaborative web applications, with a focus on frontend development, API integration, and practical full-stack projects. I have foundational knowledge of React and Angular and continue to develop my skills through hands-on projects.
 
-I'm open to remote Trainee and Junior Frontend opportunities, as well as junior roles involving React, TypeScript, or Angular.
+I'm looking for a Frontend Trainee opportunity where I can strengthen my skills and gain experience in a professional development team.
 
 ## Tech Stack
 
@@ -45,34 +45,7 @@ A full-stack SaaS application for converting images and documents, with account 
 
 *The demo showcases an example conversion workflow. It is not the full hosted SaaS deployment: the complete application requires dedicated API, database, queue, storage, and worker infrastructure.*
 
-### 2. Image to Text Converter | Angular
-
-**Angular 21 · TypeScript · Node.js · OCR API**
-
-An image-to-text application built as an Angular project.
-
-- JPEG and PNG upload with file-size validation and preview
-- OCR requests through a Node.js proxy, keeping the API key on the server
-- Angular Signals and HttpClient for state and API communication
-- Loading, error, empty-result, and clipboard feedback states
-
-[Source code](https://github.com/AndriiBezuhlyi/image-to-text-converter)
-
-### 3. Finance Panel | React + TypeScript
-
-**React · TypeScript · Vite · Ant Design · TanStack Query · React Router**
-
-A transaction dashboard that brings together data from two finance APIs.
-
-- Transaction overview, filtering, sorting, and detail views
-- Currency conversion and exchange-rate data
-- Data-source status and loading/error handling
-- Decimal arithmetic for financial calculations
-- Unit and browser test coverage
-
-[Source code](https://github.com/AndriiBezuhlyi/admin-panel-for-transactions)
-
-### 4. MyFlashCards | Vocabulary Learning App
+### 2. MyFlashCards | Vocabulary Learning App
 
 **JavaScript · SCSS · Vite · REST API**
 
@@ -85,11 +58,38 @@ A responsive English vocabulary app built with Vanilla JavaScript.
 
 [Live demo](https://flash-cards-app-psi.vercel.app/) · [Source code](https://github.com/AndriiBezuhlyi/flash-cards-app)
 
-### 5. Maria Yemets | Photography Website
+### 3. Maria Yemets | Photography Website
 
 Collaborated on a live photography portfolio website and implemented interactive frontend functionality, including a draggable before/after image comparison slider.
 
 [Visit website](https://mariayemets.com/)
+
+### 4. Image to Text Converter | Angular
+
+**Angular 21 · TypeScript · Node.js · OCR API**
+
+An image-to-text application built as an Angular project.
+
+- JPEG and PNG upload with file-size validation and preview
+- OCR requests through a Node.js proxy, keeping the API key on the server
+- Angular Signals and HttpClient for state and API communication
+- Loading, error, empty-result, and clipboard feedback states
+
+[Source code](https://github.com/AndriiBezuhlyi/image-to-text-converter)
+
+### 5. Finance Panel | React + TypeScript
+
+**React · TypeScript · Vite · Ant Design · TanStack Query · React Router**
+
+A transaction dashboard that brings together data from two finance APIs.
+
+- Transaction overview, filtering, sorting, and detail views
+- Currency conversion and exchange-rate data
+- Data-source status and loading/error handling
+- Decimal arithmetic for financial calculations
+- Unit and browser test coverage
+
+[Source code](https://github.com/AndriiBezuhlyi/admin-panel-for-transactions)
 
 ## Currently Learning
 
