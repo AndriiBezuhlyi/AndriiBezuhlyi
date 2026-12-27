@@ -1,103 +1,104 @@
-# Hi, I'm Andrii Bezuhlyi 👋
+# Hi, I'm Andrii 👋
 
-### Junior Frontend Developer | JavaScript | TypeScript | React | Learning Angular
+### Frontend Developer | JavaScript | TypeScript | React | Angular
 
-I'm a frontend developer based in France, with over a year of hands-on experience building personal and collaborative web projects.
+Self-taught developer based in France. Since October 2025, I've been building personal and collaborative web applications, with a focus on frontend development, API integration, and practical full-stack projects.
 
-I enjoy developing responsive interfaces, integrating APIs, and solving practical problems. I focus on writing understandable, maintainable code and continuously improving my technical skills.
-
-**Open to remote Trainee and Junior Frontend opportunities, including mentorship-based internships.**
+I'm open to remote Trainee and Junior Frontend opportunities, as well as junior roles involving React, TypeScript, or Angular.
 
 ## Tech Stack
 
-**Core**
-- JavaScript (ES6+), TypeScript (fundamentals)
-- HTML5, CSS3, SCSS, Responsive Design
-
 **Frontend**
-- React: Components, Props, Hooks
-- Angular: Components, Signals, Services, HttpClient (learning)
-- DOM API, Vite
+- JavaScript (ES6+), TypeScript
+- React, Angular 21
+- HTML5, CSS3, SCSS, responsive layouts
+- React Hooks, Angular Signals, forms, client-side state
 
-**Application Development**
-- REST APIs, Async/Await, CRUD
-- Form Validation, State Management
-- Modular Architecture
+**Backend and Data**
+- Node.js, NestJS
+- REST APIs, authentication, file uploads
+- PostgreSQL, Prisma, Redis, BullMQ
+- Background jobs and file-processing workflows
 
-**Tools & Workflow**
-- Git, GitHub, npm, Chrome DevTools
-- OpenAI Codex, MCP Servers (Context7, Chrome DevTools)
-- AI-assisted development, code review and debugging
-
-**Additional Exposure**
-- Node.js, NestJS, PostgreSQL, Prisma, Redis, BullMQ, Docker through project work
+**Tools and Workflow**
+- Git, GitHub, npm, Docker
+- Vitest, Jest, Playwright, Chrome DevTools
+- OpenAI Codex and MCP tools for implementation, debugging, testing, and code review
 
 ## Featured Projects
 
-### 1. Image to Text Converter | Angular
+### 1. Flux Converter | Full-Stack File Conversion SaaS
+
+**React · TypeScript · NestJS · PostgreSQL · Prisma · Redis · BullMQ · Docker**
+
+A full-stack SaaS application for converting images and documents, with account management and background processing.
+
+- Implemented email authentication, secure sessions, profile settings, and API-key management
+- Built guest access with server-side trial accounting and conversion ownership checks
+- Implemented asynchronous conversion jobs, status polling, protected downloads, and saved-file management
+- Integrated image processing with Sharp and document conversion with LibreOffice
+- Added validation, resource limits, worker isolation, and automated test coverage
+
+**Status:** Core implementation is complete. Production deployment and hosted end-to-end verification are still in progress.
+
+**[Frontend demo](https://flux-converter-six.vercel.app/)** · [Source code](https://github.com/AndriiBezuhlyi/File-Converter-SaaS)
+
+*The demo is a deployed frontend. Full production API-backed workflows have not yet been verified.*
+
+### 2. Image to Text Converter | Angular
 
 **Angular 21 · TypeScript · Node.js · OCR API**
 
-A web application developed as an internship test assignment while learning Angular.
+An image-to-text application built as an Angular project.
 
-- JPEG and PNG uploads with file size validation
-- Image preview and text extraction through an OCR API
-- Angular Signals and HttpClient for application state and API communication
-- Loading, error and empty-result handling
-- Copy-to-clipboard functionality
-- Node.js API proxy to keep credentials server-side
+- JPEG and PNG upload with file-size validation and preview
+- OCR requests through a Node.js proxy, keeping the API key on the server
+- Angular Signals and HttpClient for state and API communication
+- Loading, error, empty-result, and clipboard feedback states
 
-[View Repository](https://github.com/AndriiBezuhlyi/image-to-text-converter)
+[Source code](https://github.com/AndriiBezuhlyi/image-to-text-converter)
 
-### 2. MyFlashCards | Vocabulary Learning App
+### 3. Finance Panel | React + TypeScript
+
+**React · TypeScript · Vite · Ant Design · TanStack Query · React Router**
+
+A transaction dashboard that brings together data from two finance APIs.
+
+- Transaction overview, filtering, sorting, and detail views
+- Currency conversion and exchange-rate data
+- Data-source status and loading/error handling
+- Decimal arithmetic for financial calculations
+- Unit and browser test coverage
+
+[Source code](https://github.com/AndriiBezuhlyi/admin-panel-for-transactions)
+
+### 4. MyFlashCards | Vocabulary Learning App
 
 **JavaScript · SCSS · Vite · REST API**
 
-A responsive vocabulary-learning application built with Vanilla JavaScript.
+A responsive English vocabulary app built with Vanilla JavaScript.
 
-- Full CRUD functionality with asynchronous API requests
-- Custom state management using the publish-subscribe pattern
-- Reusable input validation
-- Weighted vocabulary practice and repetition tracking
-- Real-time search and learning statistics
-- Responsive interface with light and dark themes
+- Vocabulary CRUD, real-time search, and input validation
+- Custom state store based on the publish–subscribe pattern
+- Weighted study mode and learning progress statistics
+- Light and dark themes
 
-[Live Demo](https://flash-cards-app-psi.vercel.app/) | [View Repository](https://github.com/AndriiBezuhlyi/flash-cards-app)
+[Live demo](https://flash-cards-app-psi.vercel.app/) · [Source code](https://github.com/AndriiBezuhlyi/flash-cards-app)
 
-### 3. Flux Converter | File Conversion SaaS
+### 5. Maria Yemets | Photography Website
 
-**React · TypeScript · NestJS · PostgreSQL · Prisma · Redis · BullMQ**
+Collaborated on a live photography portfolio website and implemented interactive frontend functionality, including a draggable before/after image comparison slider.
 
-An ongoing full-stack SaaS project for converting files between different formats.
-
-- React frontend with reusable components and responsive layouts
-- Drag-and-drop file upload and validation
-- Authentication, account management and typed API integration
-- Backend development with NestJS, Prisma and PostgreSQL
-- Background processing infrastructure using Redis and BullMQ
-- AI-assisted implementation, debugging and code review
-
-**Status:** In active development.
-
-[View Repository](https://github.com/AndriiBezuhlyi/File-Converter-SaaS)
-
-### 4. Maria Yemets | Photography Website
-
-**Collaborative Frontend Development**
-
-Contributed to a live photography portfolio website, including interactive frontend features and a draggable before/after image comparison slider.
-
-[Visit Website](https://mariayemets.com/)
+[Visit website](https://mariayemets.com/)
 
 ## Currently Learning
 
-I'm currently expanding my knowledge of Angular and TypeScript, with a focus on component architecture, services, API integration and testing.
-
-I also work on improving my ability to design, debug and maintain applications independently.
+I'm continuing to improve my TypeScript and Angular skills, while strengthening my frontend architecture, testing, and full-stack development experience.
 
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/andrii-bezuhlyi-b83a31416/)
 - Email: [wotriger@gmail.com](mailto:wotriger@gmail.com)
+- GitHub: [AndriiBezuhlyi](https://github.com/AndriiBezuhlyi)
 
 **Languages:** Ukrainian (Native) · English (B1+, working toward B2)
