@@ -39,11 +39,11 @@ A full-stack SaaS application for converting images and documents, with account 
 - Integrated image processing with Sharp and document conversion with LibreOffice
 - Added validation, resource limits, worker isolation, and automated test coverage
 
-**Status:** Core implementation is complete. Production deployment and hosted end-to-end verification are still in progress.
+**Status:** Full-stack application implemented and completed. The repository contains the complete application; the public demo is a deliberately reduced showcase with a representative conversion flow.
 
-**[Frontend demo](https://flux-converter-six.vercel.app/)** · [Source code](https://github.com/AndriiBezuhlyi/File-Converter-SaaS)
+**[Live demo](https://flux-converter-six.vercel.app/)** · [Source code](https://github.com/AndriiBezuhlyi/File-Converter-SaaS)
 
-*The demo is a deployed frontend. Full production API-backed workflows have not yet been verified.*
+*The demo showcases an example conversion workflow. It is not the full hosted SaaS deployment: the complete application requires dedicated API, database, queue, storage, and worker infrastructure.*
 
 ### 2. Image to Text Converter | Angular
 
